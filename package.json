@@ -1,0 +1,17 @@
+{
+  "name": "farm-csa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bramblecut Farm: a Gatsby site",
+  "scripts": {
+    "develop": "gatsby develop",
+    "build": "gatsby build"
+  },
+  "dependencies": {
+    "gatsby": "^5.16.1",
+    "gatsby-source-filesystem": "^5.16.0",
+    "gatsby-transformer-remark": "^6.16.0",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0"
+  }
+}
