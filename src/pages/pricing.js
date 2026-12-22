@@ -163,7 +163,7 @@ export default function Page({ location }) {
             <p className="kicker">Asked at the pickup table</p>
             <h2 id="faq-title">Questions, answered</h2>
           </div>
-          <p>Something missing? Write to Juniper at <a href="mailto:support@dreamr.design">support@dreamr.design</a>. She answers after chores.</p>
+          <p>Something missing? Write to Juniper at <a href="mailto:support@dreamrdesign.com">support@dreamrdesign.com</a>. She answers after chores.</p>
         </div>
         <div className="faq">
           <details open><summary>What if I am away one week?</summary><p>Tell us by Monday. We skip that week and add its value to a later crate, or you can send a friend to pick it up in your name. Swaps per share are listed in the table above.</p></details>
