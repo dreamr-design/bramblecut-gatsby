@@ -344,6 +344,7 @@ ul { padding: 0; margin: 0; list-style: none; }
 .site-footer a { text-decoration: none; }
 .site-footer a:hover { text-decoration: underline; }
 .site-footer .copy { grid-column: 1 / -1; border-top: 1px solid #3c4a3d; padding-top: var(--s-3); margin: 0; font-family: var(--f-stamp); font-size: .82rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem; }
+.site-footer .theme-credit { grid-column: 1 / -1; }
 
 /* Responsive */
 @media (max-width: 1080px) {
@@ -408,7 +409,7 @@ ul { padding: 0; margin: 0; list-style: none; }
 }
 
 /* Theme credit: the footer line naming the brand */
-.theme-credit { font-size: 0.8125rem; opacity: 0.8; text-align: center; padding: 0.75rem 1rem 1.25rem; }
+.theme-credit { margin: 0; font-size: 0.8125rem; opacity: 0.8; text-align: center; padding: 0.75rem 1rem 1.25rem; }
 .theme-credit a { color: inherit; text-decoration: underline; }
 
 /* Slapform honeypot: off screen, never for people */
